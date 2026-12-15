@@ -795,7 +795,7 @@ I enjoy building professional E-Commerce websites, managing digital projects, an
         </div>
         
         <div class="resumebtn">
-            <a href="https://drive.google.com/drive/folders/1lTHPwOPT_wWcw9EU1HtOEUSwF9GBcuqf"_blank" class="btn"><span>Resume</span>
+            <a href="https://drive.google.com/drive/folders/1lTHPwOPT_wWcw9EU1HtOEUSwF9GBcuqf" target="_blank" rel="noopener noreferrer" class="btn"><span>Resume</span>
                 <i class="fas fa-chevron-right"></i>
             </a>
         </div>
@@ -1400,12 +1400,13 @@ document.addEventListener('visibilitychange',
 // <!-- typed js effect starts -->
 const typing = document.querySelector(".typing-text");
 if (typing && window.Typed && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    typing.textContent = "";
     new Typed(typing, {
         strings: ["Shopify Developer", "WordPress Developer", "E-commerce Developer"],
         loop: true,
         typeSpeed: 55,
-        backSpeed: 30,
-        backDelay: 1400
+        backSpeed: 55,
+        backDelay: 2400
     });
 }
 // <!-- typed js effect ends -->
